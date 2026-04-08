@@ -7,8 +7,8 @@ from transformers import CLIPProcessor, CLIPModel
 from PIL import Image
 
 # Folders
-IMAGE_FOLDER = r"D:\DataScience\data\processed_images"
-EMBED_FOLDER = r"D:\DataScience\embeddings"
+IMAGE_FOLDER = "/Users/pychey/Documents/Project/dataScience/data/processed_images"
+EMBED_FOLDER = "/Users/pychey/Documents/Project/dataScience/embeddings"
 os.makedirs(EMBED_FOLDER, exist_ok=True)
 
 # Load CLIP model

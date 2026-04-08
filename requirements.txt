@@ -1,0 +1,25 @@
+# Core
+numpy
+pillow
+opencv-python
+
+# Deep Learning
+torch
+torchvision
+transformers
+
+# Vector Search
+faiss-cpu
+
+# Classification
+scikit-learn
+
+# Visualization
+matplotlib
+
+# API
+flask
+
+# Notebook
+jupyter
+ipykernel

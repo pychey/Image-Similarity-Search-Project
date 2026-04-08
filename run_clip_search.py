@@ -8,8 +8,8 @@ from PIL import Image
 # ------------------------
 # Folders
 # ------------------------
-IMAGE_FOLDER = r"D:\DataScience\data\processed_images"
-EMBED_FOLDER = r"D:\DataScience\embeddings"
+IMAGE_FOLDER = "/Users/pychey/Documents/Project/dataScience/data/processed_images"
+EMBED_FOLDER = "/Users/pychey/Documents/Project/dataScience/embeddings"
 os.makedirs(EMBED_FOLDER, exist_ok=True)
 
 INDEX_PATH = os.path.join(EMBED_FOLDER, "product_index.faiss")
@@ -115,7 +115,7 @@ def search_similar(query_image_path, top_k=3):
 # ------------------------
 # Test search
 # ------------------------
-TEST_IMAGE = r"D:\DataScience\data\test_images\shampoo\test1.jpg"  # <-- Change to your test image
+TEST_IMAGE = "/Users/pychey/Documents/Project/dataScience/data/test_images/shampoo/test1.jpg"  # <-- Change to your test image
 results = search_similar(TEST_IMAGE, top_k=3)
 
 print("\n🔍 Top 3 similar products:")

@@ -6,7 +6,7 @@ from transformers import CLIPProcessor, CLIPModel
 from PIL import Image
 import cv2
 
-EMBED_FOLDER = r"D:\CADT Year 3th\Term2\Data Science\dataScience\embeddings"
+EMBED_FOLDER = "/Users/pychey/Documents/Project/dataScience/embeddings"
 INDEX_PATH = os.path.join(EMBED_FOLDER, "product_index.faiss")
 LABELS_PATH = os.path.join(EMBED_FOLDER, "labels.npy")
 PATHS_PATH = os.path.join(EMBED_FOLDER, "paths.npy")
